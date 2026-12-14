@@ -1,0 +1,2 @@
+ALTER TABLE tb_ninjas ADD COLUMN rank VARCHAR(255);
+ALTER TABLE tb_ninjas ADD COLUMN img_url VARCHAR(255);
